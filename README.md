@@ -2,7 +2,7 @@
 
 A React app to track daily expenses by category.
 
-**Live demo:https://expense-tracker-five-psi-66.vercel.app/
+Live demo:https://expense-tracker-five-psi-66.vercel.app/
 
 ## Features
 - Add and delete expenses
@@ -18,4 +18,3 @@ React, Vite, Recharts, CSS
     cd expense-tracker
     npm install
     npm run dev
-    
