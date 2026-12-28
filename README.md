@@ -2,7 +2,7 @@
 
 A React app to track daily expenses by category.
 
-**Live demo:** YOUR-VERCEL-LINK
+**Live demo:https://expense-tracker-five-psi-66.vercel.app/
 
 ## Features
 - Add and delete expenses
